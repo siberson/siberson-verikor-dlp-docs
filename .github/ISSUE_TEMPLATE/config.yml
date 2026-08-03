@@ -1,0 +1,14 @@
+blank_issues_enabled: false
+
+contact_links:
+  - name: Siberson Support
+    url: https://siberson.atlassian.net/servicedesk
+    about: Use the official support portal for product support and security-sensitive matters.
+
+  - name: Request a Demo
+    url: https://www.siberson.com/contact.html
+    about: Contact Siberson for demonstrations, evaluations and proof-of-concept requests.
+
+  - name: DLP Test Tool
+    url: https://www.siberson.com/dlp-test.html
+    about: Use synthetic data to validate supported DLP web-channel and detection scenarios.
